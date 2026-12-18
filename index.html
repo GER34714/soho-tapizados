@@ -871,53 +871,46 @@
 
     .antes-despues-track {
       display: flex;
-      align-items: stretch;
-      min-height: 300px;
+      width: 100%;
       transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       will-change: transform;
     }
 
     .ad-slide {
       flex: 0 0 100%;
-      min-width: 0;
+      width: 100%;
+      min-width: 100%;
       padding: 0 2px;
-      display: flex;
+      box-sizing: border-box;
     }
 
     .ad-frame {
-      position: relative;
       width: 100%;
       border-radius: var(--radius);
       overflow: hidden;
       background: var(--black-card);
       border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
+      display: block;
     }
 
     .ad-image-wrap {
       position: relative;
       width: 100%;
+      height: 0;
+      padding-bottom: 62.5%; /* 16:10 */
       background: #0d0d0d;
       overflow: hidden;
-      aspect-ratio: 16 / 10;
-      min-height: 200px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    @media (max-width: 640px) {
-      .ad-image-wrap { aspect-ratio: 4 / 3; }
     }
 
     .ad-image-wrap img {
+      position: absolute;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       object-fit: contain;
       display: block;
       transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      position: relative;
       z-index: 1;
     }
 
@@ -2535,6 +2528,8 @@
         adCarousel.addEventListener('mouseleave', startAdAuto);
 
         buildAdDots();
+        adIndex = 0;
+        updateAd();
         startAdAuto();
       }
 
