@@ -823,8 +823,6 @@
       padding-top: 56px;
       border-top: 1px solid var(--border);
       position: relative;
-      opacity: 1 !important;
-      transform: none !important;
     }
 
     .antes-despues-heading {
@@ -877,8 +875,8 @@
     }
 
     .ad-slide {
-      flex: 0 0 100%;
       width: 100%;
+      flex: 0 0 100%;
       min-width: 100%;
       padding: 0;
       box-sizing: border-box;
@@ -918,48 +916,6 @@
       transform: scale(1.03);
     }
 
-    .ad-image-wrap .ad-fallback {
-      display: none;
-      position: absolute;
-      inset: 0;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      background: var(--black-card);
-      color: var(--white-dim);
-      padding: 24px;
-      text-align: center;
-      border: 1px dashed rgba(0, 212, 200, 0.3);
-      z-index: 3;
-    }
-
-    .ad-image-wrap .ad-fallback svg {
-      width: 44px;
-      height: 44px;
-      stroke: var(--turquoise);
-      stroke-width: 1.5;
-      fill: none;
-    }
-
-    .ad-image-wrap .ad-fallback span {
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      font-weight: 600;
-      color: var(--white-dim);
-    }
-
-    .ad-image-wrap .ad-fallback a {
-      font-size: 0.6875rem;
-      color: var(--turquoise);
-      text-decoration: underline;
-      margin-top: 4px;
-    }
-
-    .ad-image-wrap.img-failed img { display: none; }
-    .ad-image-wrap.img-failed .ad-fallback { display: flex; }
-
     .ad-badge {
       position: absolute;
       top: 16px;
@@ -979,6 +935,26 @@
       color: var(--black);
       border: 1px solid var(--turquoise);
       box-shadow: 0 0 20px var(--turquoise-glow);
+    }
+
+    /* Aviso discreto si la imagen no cargó (naturalWidth === 0) */
+    .ad-img-warning {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      z-index: 3;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--turquoise);
+      background: rgba(10, 10, 10, 0.85);
+      border: 1px solid rgba(0, 212, 200, 0.35);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      pointer-events: none;
     }
 
     .ad-caption {
@@ -1875,17 +1851,12 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg?v=2"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg"
                     alt="Sillones antes y después de la limpieza profunda"
                     loading="eager"
-                    decoding="async"
-                    referrerpolicy="no-referrer">
+                    decoding="async">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
-                  <div class="ad-fallback">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
-                  </div>
+                  <span class="ad-img-warning" hidden>No se pudo cargar</span>
                 </div>
                 <div class="ad-caption">
                   <div>
@@ -1902,17 +1873,12 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp?v=2"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp"
                     alt="Butacas antes y después de la limpieza profunda"
                     loading="eager"
-                    decoding="async"
-                    referrerpolicy="no-referrer">
+                    decoding="async">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
-                  <div class="ad-fallback">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp?v=2" target="_blank" rel="noopener">Abrir imagen</a>
-                  </div>
+                  <span class="ad-img-warning" hidden>No se pudo cargar</span>
                 </div>
                 <div class="ad-caption">
                   <div>
@@ -1929,17 +1895,12 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg?v=2"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg"
                     alt="Sillas antes y después de la limpieza profunda"
                     loading="eager"
-                    decoding="async"
-                    referrerpolicy="no-referrer">
+                    decoding="async">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
-                  <div class="ad-fallback">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
-                  </div>
+                  <span class="ad-img-warning" hidden>No se pudo cargar</span>
                 </div>
                 <div class="ad-caption">
                   <div>
@@ -1956,17 +1917,12 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg?v=2"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg"
                     alt="Colchones antes y después de la limpieza profunda"
                     loading="eager"
-                    decoding="async"
-                    referrerpolicy="no-referrer">
+                    decoding="async">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
-                  <div class="ad-fallback">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
-                  </div>
+                  <span class="ad-img-warning" hidden>No se pudo cargar</span>
                 </div>
                 <div class="ad-caption">
                   <div>
@@ -2490,33 +2446,22 @@
       const adNext = document.getElementById('adNext');
       const adDots = document.getElementById('adDots');
 
-      /* Reintento único con cache-busting para imágenes de #adTrack */
-      function buildRetryUrl(url) {
-        const u = new URL(url, window.location.href);
-        u.searchParams.set('retry', Date.now());
-        return u.toString();
-      }
-
-      function attachAdImageRetry() {
-        if (!adTrack) return;
-        const imgs = adTrack.querySelectorAll('.ad-image-wrap img');
-        imgs.forEach(function(img) {
-          let retried = false;
-          img.addEventListener('error', function() {
-            if (!retried) {
-              retried = true;
-              const original = img.getAttribute('src') || img.src;
-              const retryUrl = buildRetryUrl(original);
-              img.src = retryUrl;
-              return;
+      /* Aviso discreto si naturalWidth === 0 tras cargar (sin ocultar la imagen) */
+      if (adTrack) {
+        const adImgs = adTrack.querySelectorAll('.ad-image-wrap img');
+        adImgs.forEach(function(img) {
+          const checkLoaded = function() {
+            if (img.complete && img.naturalWidth === 0) {
+              const wrap = img.closest('.ad-image-wrap');
+              const warning = wrap ? wrap.querySelector('.ad-img-warning') : null;
+              if (warning) warning.hidden = false;
+              console.warn('[SOHO][Antes/Después] Imagen sin dimensiones naturales:', img.currentSrc || img.src);
             }
-            const wrap = img.parentElement;
-            if (wrap) wrap.classList.add('img-failed');
-            console.warn('[SOHO][Antes/Después] Imagen falló tras reintento:', img.src);
-          });
+          };
+          if (img.complete) checkLoaded();
+          else img.addEventListener('load', checkLoaded);
         });
       }
-      attachAdImageRetry();
 
       if (adTrack && adSlides.length > 0) {
         let adIndex = 0, adInterval = null;
