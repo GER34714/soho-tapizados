@@ -988,8 +988,53 @@
     .ad-image-wrap img {
       width: 100%;
       height: 100%;
-      object-fit: contain;
+      object-fit: cover;
       display: block;
+      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .ad-frame:hover .ad-image-wrap img {
+      transform: scale(1.03);
+    }
+
+    .ad-image-wrap .ad-fallback {
+      display: none;
+      position: absolute;
+      inset: 0;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: var(--black-card);
+      color: var(--white-dim);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .ad-image-wrap .ad-fallback svg {
+      width: 44px;
+      height: 44px;
+      stroke: var(--turquoise);
+      stroke-width: 1.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ad-image-wrap .ad-fallback span {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--white-dim);
+    }
+
+    .ad-image-wrap.img-failed img {
+      display: none;
+    }
+
+    .ad-image-wrap.img-failed .ad-fallback {
+      display: flex;
     }
 
     .ad-badge {
@@ -2043,7 +2088,15 @@
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
-                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones%20antes%20y%20despues.jpeg" alt="Sillón tapizado antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                  <img
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones%20antes%20y%20despues.jpeg"
+                    alt="Sillón tapizado antes y después de la limpieza profunda"
+                    loading="eager"
+                    onerror="this.parentElement.classList.add('img-failed');">
+                  <div class="ad-fallback">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    <span>Sillones · Antes y después</span>
+                  </div>
                 </div>
                 <div class="ad-caption">
                   <div class="ad-caption-text">
@@ -2059,7 +2112,15 @@
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
-                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20butacas.webp" alt="Butacas tapizadas antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                  <img
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20butacas.webp"
+                    alt="Butacas tapizadas antes y después de la limpieza profunda"
+                    loading="eager"
+                    onerror="this.parentElement.classList.add('img-failed');">
+                  <div class="ad-fallback">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    <span>Butacas · Antes y después</span>
+                  </div>
                 </div>
                 <div class="ad-caption">
                   <div class="ad-caption-text">
@@ -2075,7 +2136,15 @@
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
-                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20sillas.jpeg" alt="Sillas tapizadas antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                  <img
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20sillas.jpeg"
+                    alt="Sillas tapizadas antes y después de la limpieza profunda"
+                    loading="eager"
+                    onerror="this.parentElement.classList.add('img-failed');">
+                  <div class="ad-fallback">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    <span>Sillas · Antes y después</span>
+                  </div>
                 </div>
                 <div class="ad-caption">
                   <div class="ad-caption-text">
@@ -2091,7 +2160,15 @@
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
-                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20colchones.jpeg" alt="Colchón antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                  <img
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20colchones.jpeg"
+                    alt="Colchón antes y después de la limpieza profunda"
+                    loading="eager"
+                    onerror="this.parentElement.classList.add('img-failed');">
+                  <div class="ad-fallback">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    <span>Colchones · Antes y después</span>
+                  </div>
                 </div>
                 <div class="ad-caption">
                   <div class="ad-caption-text">
@@ -2414,7 +2491,7 @@
     </div>
   </section>
 
-  <!-- ===== ZONA / COBERTURA (casi al final, arriba de Redes) ===== -->
+  <!-- ===== ZONA / COBERTURA ===== -->
   <section class="section zona" id="zona">
     <div class="container">
       <div class="section-header reveal">
