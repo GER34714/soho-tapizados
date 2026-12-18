@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="SOHO Limpieza de Tapizados">
-  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp">
+  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SOHO Limpieza de Tapizados - Renová tus espacios, recuperá tus tapizados">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SOHO | Limpieza de Tapizados a Domicilio">
   <meta name="twitter:description" content="Limpieza profunda a domicilio para sillones, sillas, colchones y autos. Zona Norte del Gran Buenos Aires.">
-  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp">
+  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp?v=2">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -823,6 +823,8 @@
       padding-top: 56px;
       border-top: 1px solid var(--border);
       position: relative;
+      opacity: 1 !important;
+      transform: none !important;
     }
 
     .antes-despues-heading {
@@ -898,6 +900,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      min-height: 200px;
     }
 
     @media (max-width: 640px) {
@@ -910,6 +913,8 @@
       object-fit: contain;
       display: block;
       transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position: relative;
+      z-index: 1;
     }
 
     .ad-frame:hover .ad-image-wrap img {
@@ -929,6 +934,7 @@
       padding: 24px;
       text-align: center;
       border: 1px dashed rgba(0, 212, 200, 0.3);
+      z-index: 3;
     }
 
     .ad-image-wrap .ad-fallback svg {
@@ -1737,7 +1743,7 @@
     <div class="container header-inner">
       <a href="#" class="logo" aria-label="SOHO Limpieza de Tapizados - Inicio">
         <span class="logo-img-wrap">
-          <img src="https://iili.io/oAtVGMg.md.webp" alt="Logo SOHO" class="logo-img" width="48" height="48">
+          <img src="https://iili.io/oAtVGMg.md.webp?v=2" alt="Logo SOHO" class="logo-img" width="48" height="48" referrerpolicy="no-referrer">
         </span>
         <span class="logo-text">
           <span class="logo-main">SOH<span>O</span></span>
@@ -1784,7 +1790,7 @@
 
     <div class="hero-content">
       <div class="hero-logo">
-        <img src="https://iili.io/oAtVGMg.md.webp" alt="Logo SOHO Limpieza de Tapizados" class="hero-logo-img" width="130" height="130">
+        <img src="https://iili.io/oAtVGMg.md.webp?v=2" alt="Logo SOHO Limpieza de Tapizados" class="hero-logo-img" width="130" height="130" referrerpolicy="no-referrer">
       </div>
       <div class="hero-eyebrow">Servicio a domicilio · Zona Norte GBA</div>
       <h1 class="hero-title">SOH<span class="accent">O</span></h1>
@@ -1858,7 +1864,7 @@
       </div>
 
       <!-- ===== RESULTADOS REALES (ANTES / DESPUÉS) ===== -->
-      <div class="antes-despues-wrap reveal" id="antesDespues">
+      <div class="antes-despues-wrap" id="antesDespues">
         <div class="antes-despues-heading">
           <div class="antes-despues-label">Resultados reales</div>
           <h3 class="antes-despues-title">Antes y <span class="accent">después</span></h3>
@@ -1872,15 +1878,16 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg?v=2"
                     alt="Sillones antes y después de la limpieza profunda"
                     loading="eager"
+                    referrerpolicy="no-referrer"
                     onerror="this.parentElement.classList.add('img-failed');">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1898,15 +1905,16 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp?v=2"
                     alt="Butacas antes y después de la limpieza profunda"
                     loading="eager"
+                    referrerpolicy="no-referrer"
                     onerror="this.parentElement.classList.add('img-failed');">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp?v=2" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1924,15 +1932,16 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg?v=2"
                     alt="Sillas antes y después de la limpieza profunda"
                     loading="eager"
+                    referrerpolicy="no-referrer"
                     onerror="this.parentElement.classList.add('img-failed');">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1950,15 +1959,16 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg?v=2"
                     alt="Colchones antes y después de la limpieza profunda"
                     loading="eager"
+                    referrerpolicy="no-referrer"
                     onerror="this.parentElement.classList.add('img-failed');">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg?v=2" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -2014,7 +2024,7 @@
         <!-- Sillones -->
         <div class="servicio-card reveal reveal-delay-1">
           <div class="servicio-img-wrap">
-            <img src="https://iili.io/oAylx1a.md.jpg" alt="Limpieza profunda de sillón tapizado en living" loading="lazy" width="600" height="600" onerror="this.parentElement.classList.add('img-failed');">
+            <img src="https://iili.io/oAylx1a.md.jpg?v=2" alt="Limpieza profunda de sillón tapizado en living" loading="lazy" width="600" height="600" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('img-failed');">
             <div class="img-fallback-box">
               <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
               <span>Imagen no disponible</span>
@@ -2030,7 +2040,7 @@
         <!-- Sillas -->
         <div class="servicio-card reveal reveal-delay-2">
           <div class="servicio-img-wrap">
-            <img src="https://iili.io/oAyl4TB.md.jpg" alt="Limpieza y cuidado de sillas tapizadas" loading="lazy" width="600" height="600" onerror="this.parentElement.classList.add('img-failed');">
+            <img src="https://iili.io/oAyl4TB.md.jpg?v=2" alt="Limpieza y cuidado de sillas tapizadas" loading="lazy" width="600" height="600" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('img-failed');">
             <div class="img-fallback-box">
               <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
               <span>Imagen no disponible</span>
@@ -2046,7 +2056,7 @@
         <!-- Colchones -->
         <div class="servicio-card reveal reveal-delay-3">
           <div class="servicio-img-wrap">
-            <img src="https://iili.io/oAy0cuV.md.jpg" alt="Limpieza de colchón para mayor higiene y frescura" loading="lazy" width="600" height="600" onerror="this.parentElement.classList.add('img-failed');">
+            <img src="https://iili.io/oAy0cuV.md.jpg?v=2" alt="Limpieza de colchón para mayor higiene y frescura" loading="lazy" width="600" height="600" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('img-failed');">
             <div class="img-fallback-box">
               <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
               <span>Imagen no disponible</span>
@@ -2062,7 +2072,7 @@
         <!-- Autos -->
         <div class="servicio-card reveal reveal-delay-4">
           <div class="servicio-img-wrap">
-            <img src="https://iili.io/oAy1INp.md.jpg" alt="Limpieza de tapizados interiores de auto" loading="lazy" width="600" height="600" onerror="this.parentElement.classList.add('img-failed');">
+            <img src="https://iili.io/oAy1INp.md.jpg?v=2" alt="Limpieza de tapizados interiores de auto" loading="lazy" width="600" height="600" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('img-failed');">
             <div class="img-fallback-box">
               <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
               <span>Imagen no disponible</span>
@@ -2374,7 +2384,7 @@
         <div class="footer-brand">
           <a href="#" class="logo" aria-label="SOHO Limpieza de Tapizados - Inicio">
             <span class="logo-img-wrap">
-              <img src="https://iili.io/oAtVGMg.md.webp" alt="Logo SOHO" class="logo-img" width="48" height="48">
+              <img src="https://iili.io/oAtVGMg.md.webp?v=2" alt="Logo SOHO" class="logo-img" width="48" height="48" referrerpolicy="no-referrer">
             </span>
             <span class="logo-text">
               <span class="logo-main">SOH<span>O</span></span>
