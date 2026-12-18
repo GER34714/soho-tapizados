@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="SOHO Limpieza de Tapizados">
-  <meta property="og:image" content="https://iili.io/oR9KML7.md.jpg">
+  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og%20tags.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SOHO Limpieza de Tapizados - Renová tus espacios, recuperá tus tapizados">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SOHO | Limpieza de Tapizados a Domicilio">
   <meta name="twitter:description" content="Limpieza profunda a domicilio para sillones, sillas, colchones y autos. Zona Norte del Gran Buenos Aires.">
-  <meta name="twitter:image" content="https://iili.io/oR9KML7.md.jpg">
+  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og%20tags.webp">
   <meta name="twitter:image:alt" content="SOHO Limpieza de Tapizados">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -894,6 +894,240 @@
       line-height: 1.55;
     }
 
+    /* ===== ANTES / DESPUÉS CARRUSEL ===== */
+    .antes-despues-wrap {
+      margin-top: 56px;
+      padding-top: 56px;
+      border-top: 1px solid var(--border);
+      position: relative;
+    }
+
+    .antes-despues-heading {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .antes-despues-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--turquoise);
+      margin-bottom: 12px;
+    }
+
+    .antes-despues-label::before,
+    .antes-despues-label::after {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: var(--turquoise);
+    }
+
+    .antes-despues-title {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--white);
+    }
+
+    .antes-despues-title .accent {
+      color: var(--turquoise);
+    }
+
+    .antes-despues-carousel {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: var(--radius);
+    }
+
+    .antes-despues-track {
+      display: flex;
+      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      will-change: transform;
+    }
+
+    .ad-slide {
+      flex: 0 0 100%;
+      min-width: 0;
+      padding: 0 2px;
+    }
+
+    .ad-frame {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ad-image-wrap {
+      position: relative;
+      width: 100%;
+      background: #0d0d0d;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (max-width: 640px) {
+      .ad-image-wrap {
+        aspect-ratio: 4 / 3;
+      }
+    }
+
+    .ad-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .ad-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.625rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ad-badge-antes {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .ad-badge-despues {
+      background: var(--turquoise);
+      color: var(--black);
+      border: 1px solid var(--turquoise);
+      box-shadow: 0 0 20px var(--turquoise-glow);
+    }
+
+    .ad-caption {
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      background: var(--black-card);
+    }
+
+    .ad-caption-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .ad-caption-title {
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--white);
+    }
+
+    .ad-caption-sub {
+      font-size: 0.75rem;
+      color: var(--white-dim);
+    }
+
+    .ad-caption-tag {
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--turquoise);
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 212, 200, 0.3);
+      background: rgba(0, 212, 200, 0.06);
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    /* Controles del carrusel antes/después */
+    .ad-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .ad-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .ad-btn:hover {
+      border-color: var(--turquoise);
+      color: var(--turquoise);
+      transform: scale(1.05);
+    }
+
+    .ad-btn svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ad-dots {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .ad-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      transition: var(--transition);
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    .ad-dot.active {
+      background: var(--turquoise);
+      width: 28px;
+      border-radius: 999px;
+    }
+
+    .ad-dot:hover {
+      background: rgba(255, 255, 255, 0.45);
+    }
+
     /* ===== ZONA / COBERTURA ===== */
     .zona {
       background: var(--black-soft);
@@ -1652,6 +1886,19 @@
       .resenas-cta {
         padding: 24px 20px;
       }
+      .ad-caption {
+        padding: 16px 18px;
+      }
+      .ad-btn {
+        width: 38px;
+        height: 38px;
+      }
+      .ad-badge {
+        top: 12px;
+        left: 12px;
+        padding: 5px 10px;
+        font-size: 0.5625rem;
+      }
     }
   </style>
 </head>
@@ -1781,6 +2028,96 @@
           <p class="beneficio-text">Vamos a tu casa. Sin traslados ni complicaciones.</p>
         </div>
       </div>
+
+      <!-- ===== ANTES / DESPUÉS CARRUSEL ===== -->
+      <div class="antes-despues-wrap reveal" id="antesDespues">
+        <div class="antes-despues-heading">
+          <div class="antes-despues-label">Resultados reales</div>
+          <h3 class="antes-despues-title">Antes y <span class="accent">después</span></h3>
+        </div>
+
+        <div class="antes-despues-carousel" id="adCarousel">
+          <div class="antes-despues-track" id="adTrack">
+
+            <!-- Slide 1: Sillones -->
+            <div class="ad-slide">
+              <div class="ad-frame">
+                <div class="ad-image-wrap">
+                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones%20antes%20y%20despues.jpeg" alt="Sillón tapizado antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                </div>
+                <div class="ad-caption">
+                  <div class="ad-caption-text">
+                    <span class="ad-caption-title">Sillones</span>
+                    <span class="ad-caption-sub">Limpieza profunda · Living</span>
+                  </div>
+                  <span class="ad-caption-tag">Antes / Después</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Butacas -->
+            <div class="ad-slide">
+              <div class="ad-frame">
+                <div class="ad-image-wrap">
+                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20butacas.webp" alt="Butacas tapizadas antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                </div>
+                <div class="ad-caption">
+                  <div class="ad-caption-text">
+                    <span class="ad-caption-title">Butacas</span>
+                    <span class="ad-caption-sub">Limpieza profunda · Living</span>
+                  </div>
+                  <span class="ad-caption-tag">Antes / Después</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Sillas -->
+            <div class="ad-slide">
+              <div class="ad-frame">
+                <div class="ad-image-wrap">
+                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20sillas.jpeg" alt="Sillas tapizadas antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                </div>
+                <div class="ad-caption">
+                  <div class="ad-caption-text">
+                    <span class="ad-caption-title">Sillas</span>
+                    <span class="ad-caption-sub">Limpieza profunda · Comedor</span>
+                  </div>
+                  <span class="ad-caption-tag">Antes / Después</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4: Colchones -->
+            <div class="ad-slide">
+              <div class="ad-frame">
+                <div class="ad-image-wrap">
+                  <img src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20colchones.jpeg" alt="Colchón antes y después de la limpieza profunda" loading="lazy" width="1200" height="750" onerror="this.style.opacity='0.2';">
+                </div>
+                <div class="ad-caption">
+                  <div class="ad-caption-text">
+                    <span class="ad-caption-title">Colchones</span>
+                    <span class="ad-caption-sub">Limpieza profunda · Dormitorio</span>
+                  </div>
+                  <span class="ad-caption-tag">Antes / Después</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Controles -->
+        <div class="ad-controls">
+          <button class="ad-btn" id="adPrev" aria-label="Slide anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="ad-dots" id="adDots" role="tablist" aria-label="Seleccionar imagen antes y después"></div>
+          <button class="ad-btn" id="adNext" aria-label="Siguiente slide">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -2308,6 +2645,98 @@
       });
 
       startCarousel();
+
+      /* ===== ANTES / DESPUÉS CARRUSEL ===== */
+      const adTrack = document.getElementById('adTrack');
+      const adSlides = adTrack ? Array.from(adTrack.children) : [];
+      const adPrev = document.getElementById('adPrev');
+      const adNext = document.getElementById('adNext');
+      const adDots = document.getElementById('adDots');
+
+      if (adTrack && adSlides.length > 0) {
+        let adIndex = 0;
+        let adInterval = null;
+        const AD_DURATION = 5000;
+
+        function buildAdDots() {
+          adDots.innerHTML = '';
+          for (let i = 0; i < adSlides.length; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'ad-dot' + (i === adIndex ? ' active' : '');
+            dot.setAttribute('role', 'tab');
+            dot.setAttribute('aria-selected', i === adIndex ? 'true' : 'false');
+            dot.setAttribute('aria-label', 'Ver resultado ' + (i + 1));
+            dot.addEventListener('click', function() {
+              adIndex = i;
+              updateAd();
+              resetAdAuto();
+            });
+            adDots.appendChild(dot);
+          }
+        }
+
+        function updateAd() {
+          if (adIndex < 0) adIndex = adSlides.length - 1;
+          if (adIndex >= adSlides.length) adIndex = 0;
+
+          adTrack.style.transform = 'translateX(' + (-adIndex * 100) + '%)';
+
+          const dotsArr = adDots.children;
+          for (let i = 0; i < dotsArr.length; i++) {
+            dotsArr[i].classList.toggle('active', i === adIndex);
+            dotsArr[i].setAttribute('aria-selected', i === adIndex ? 'true' : 'false');
+          }
+        }
+
+        function nextAd() {
+          adIndex++;
+          if (adIndex >= adSlides.length) adIndex = 0;
+          updateAd();
+        }
+
+        function prevAd() {
+          adIndex--;
+          if (adIndex < 0) adIndex = adSlides.length - 1;
+          updateAd();
+        }
+
+        function startAdAuto() {
+          if (adInterval) clearInterval(adInterval);
+          adInterval = setInterval(nextAd, AD_DURATION);
+        }
+
+        function resetAdAuto() {
+          if (adInterval) clearInterval(adInterval);
+          startAdAuto();
+        }
+
+        if (adPrev) {
+          adPrev.addEventListener('click', function() {
+            prevAd();
+            resetAdAuto();
+          });
+        }
+
+        if (adNext) {
+          adNext.addEventListener('click', function() {
+            nextAd();
+            resetAdAuto();
+          });
+        }
+
+        const adCarousel = document.getElementById('adCarousel');
+        if (adCarousel) {
+          adCarousel.addEventListener('mouseenter', function() {
+            if (adInterval) clearInterval(adInterval);
+          });
+          adCarousel.addEventListener('mouseleave', function() {
+            startAdAuto();
+          });
+        }
+
+        buildAdDots();
+        startAdAuto();
+      }
 
       /* ===== RESEÑAS CARRUSEL ROTATIVO ===== */
       const resenasTrack = document.getElementById('resenasTrack');
