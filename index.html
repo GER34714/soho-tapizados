@@ -880,7 +880,7 @@
       flex: 0 0 100%;
       width: 100%;
       min-width: 100%;
-      padding: 0 2px;
+      padding: 0;
       box-sizing: border-box;
     }
 
@@ -1878,8 +1878,8 @@
                     src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg?v=2"
                     alt="Sillones antes y después de la limpieza profunda"
                     loading="eager"
-                    referrerpolicy="no-referrer"
-                    onerror="this.parentElement.classList.add('img-failed');">
+                    decoding="async"
+                    referrerpolicy="no-referrer">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -1905,8 +1905,8 @@
                     src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp?v=2"
                     alt="Butacas antes y después de la limpieza profunda"
                     loading="eager"
-                    referrerpolicy="no-referrer"
-                    onerror="this.parentElement.classList.add('img-failed');">
+                    decoding="async"
+                    referrerpolicy="no-referrer">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -1932,8 +1932,8 @@
                     src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg?v=2"
                     alt="Sillas antes y después de la limpieza profunda"
                     loading="eager"
-                    referrerpolicy="no-referrer"
-                    onerror="this.parentElement.classList.add('img-failed');">
+                    decoding="async"
+                    referrerpolicy="no-referrer">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -1959,8 +1959,8 @@
                     src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg?v=2"
                     alt="Colchones antes y después de la limpieza profunda"
                     loading="eager"
-                    referrerpolicy="no-referrer"
-                    onerror="this.parentElement.classList.add('img-failed');">
+                    decoding="async"
+                    referrerpolicy="no-referrer">
                   <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
@@ -2483,15 +2483,44 @@
       heroSection.addEventListener('mouseleave', startCarousel);
       startCarousel();
 
-      /* RESULTADOS CARRUSEL */
+      /* ===== RESULTADOS CARRUSEL (ANTES / DESPUÉS) ===== */
       const adTrack = document.getElementById('adTrack');
       const adSlides = adTrack ? Array.from(adTrack.children) : [];
       const adPrev = document.getElementById('adPrev');
       const adNext = document.getElementById('adNext');
       const adDots = document.getElementById('adDots');
 
+      /* Reintento único con cache-busting para imágenes de #adTrack */
+      function buildRetryUrl(url) {
+        const u = new URL(url, window.location.href);
+        u.searchParams.set('retry', Date.now());
+        return u.toString();
+      }
+
+      function attachAdImageRetry() {
+        if (!adTrack) return;
+        const imgs = adTrack.querySelectorAll('.ad-image-wrap img');
+        imgs.forEach(function(img) {
+          let retried = false;
+          img.addEventListener('error', function() {
+            if (!retried) {
+              retried = true;
+              const original = img.getAttribute('src') || img.src;
+              const retryUrl = buildRetryUrl(original);
+              img.src = retryUrl;
+              return;
+            }
+            const wrap = img.parentElement;
+            if (wrap) wrap.classList.add('img-failed');
+            console.warn('[SOHO][Antes/Después] Imagen falló tras reintento:', img.src);
+          });
+        });
+      }
+      attachAdImageRetry();
+
       if (adTrack && adSlides.length > 0) {
         let adIndex = 0, adInterval = null;
+
         function buildAdDots() {
           adDots.innerHTML = '';
           for (let i = 0; i < adSlides.length; i++) {
@@ -2506,6 +2535,7 @@
             adDots.appendChild(dot);
           }
         }
+
         function updateAd() {
           if (adIndex < 0) adIndex = adSlides.length - 1;
           if (adIndex >= adSlides.length) adIndex = 0;
@@ -2515,6 +2545,7 @@
             dotsArr[i].classList.toggle('active', i === adIndex);
           }
         }
+
         function nextAd() { adIndex = (adIndex + 1) % adSlides.length; updateAd(); }
         function prevAd() { adIndex = (adIndex - 1 + adSlides.length) % adSlides.length; updateAd(); }
         function startAdAuto() { if (adInterval) clearInterval(adInterval); adInterval = setInterval(nextAd, 5000); }
@@ -2527,8 +2558,9 @@
         adCarousel.addEventListener('mouseenter', function() { if (adInterval) clearInterval(adInterval); });
         adCarousel.addEventListener('mouseleave', startAdAuto);
 
-        buildAdDots();
+        /* Sincronizar estado inicial */
         adIndex = 0;
+        buildAdDots();
         updateAd();
         startAdAuto();
       }
