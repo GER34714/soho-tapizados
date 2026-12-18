@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="SOHO Limpieza de Tapizados">
-  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og%20tags.webp">
+  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og-tags.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SOHO Limpieza de Tapizados - Renová tus espacios, recuperá tus tapizados">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SOHO | Limpieza de Tapizados a Domicilio">
   <meta name="twitter:description" content="Limpieza profunda a domicilio para sillones, sillas, colchones y autos. Zona Norte del Gran Buenos Aires.">
-  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og%20tags.webp">
+  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og-tags.webp">
   <meta name="twitter:image:alt" content="SOHO Limpieza de Tapizados">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +49,6 @@
       --border: rgba(255, 255, 255, 0.08);
       --radius: 16px;
       --radius-sm: 10px;
-      --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
       --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
 
@@ -92,18 +91,6 @@
       padding: 0 24px;
     }
 
-    /* ===== UTILITY ===== */
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      border: 0;
-    }
-
     /* ===== BUTTONS ===== */
     .btn {
       display: inline-flex;
@@ -141,11 +128,6 @@
       border-color: var(--turquoise);
       color: var(--turquoise);
       transform: translateY(-2px);
-    }
-
-    .btn-sm {
-      padding: 12px 24px;
-      font-size: 0.75rem;
     }
 
     /* ===== HEADER ===== */
@@ -217,18 +199,9 @@
     }
 
     @keyframes neonRing {
-      0% {
-        opacity: 0.55;
-        transform: scale(0.85);
-      }
-      70% {
-        opacity: 0;
-        transform: scale(1.25);
-      }
-      100% {
-        opacity: 0;
-        transform: scale(1.25);
-      }
+      0% { opacity: 0.55; transform: scale(0.85); }
+      70% { opacity: 0; transform: scale(1.25); }
+      100% { opacity: 0; transform: scale(1.25); }
     }
 
     .logo-text {
@@ -361,15 +334,9 @@
     }
 
     @media (min-width: 900px) {
-      .nav-desktop {
-        display: flex;
-      }
-      .menu-toggle {
-        display: none;
-      }
-      .nav-mobile {
-        display: none;
-      }
+      .nav-desktop { display: flex; }
+      .menu-toggle { display: none; }
+      .nav-mobile { display: none; }
     }
 
     /* ===== HERO ===== */
@@ -531,14 +498,8 @@
     }
 
     @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(28px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(28px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .hero-controls {
@@ -563,10 +524,6 @@
     .hero-dot.active {
       background: var(--turquoise);
       width: 48px;
-    }
-
-    .hero-dot:hover {
-      background: rgba(255, 255, 255, 0.5);
     }
 
     /* ===== SECTION COMMON ===== */
@@ -626,15 +583,11 @@
     }
 
     @media (min-width: 640px) {
-      .servicios-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .servicios-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (min-width: 1024px) {
-      .servicios-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
+      .servicios-grid { grid-template-columns: repeat(4, 1fr); }
     }
 
     .servicio-card {
@@ -651,7 +604,6 @@
     .servicio-card:hover {
       border-color: rgba(0, 212, 200, 0.25);
       transform: translateY(-4px);
-      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.45);
     }
 
     .servicio-img-wrap {
@@ -669,31 +621,12 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
-      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      transition: transform 0.7s;
       padding: 8px;
     }
 
     .servicio-card:hover .servicio-img-wrap img {
       transform: scale(1.05);
-    }
-
-    .servicio-accent {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--turquoise);
-      z-index: 2;
-      opacity: 0;
-      transform: scale(0);
-      transition: var(--transition);
-    }
-
-    .servicio-card:hover .servicio-accent {
-      opacity: 1;
-      transform: scale(1);
     }
 
     .servicio-img-wrap .img-fallback-box {
@@ -706,9 +639,6 @@
       gap: 12px;
       background: var(--black-card);
       color: var(--white-dim);
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
       padding: 24px;
       text-align: center;
     }
@@ -721,13 +651,8 @@
       fill: none;
     }
 
-    .servicio-img-wrap.img-failed img {
-      display: none;
-    }
-
-    .servicio-img-wrap.img-failed .img-fallback-box {
-      display: flex;
-    }
+    .servicio-img-wrap.img-failed img { display: none; }
+    .servicio-img-wrap.img-failed .img-fallback-box { display: flex; }
 
     .servicio-info {
       padding: 20px 22px 24px;
@@ -783,14 +708,11 @@
       font-size: clamp(1.75rem, 4vw, 3rem);
       font-weight: 900;
       line-height: 1.1;
-      letter-spacing: -0.01em;
       color: var(--white);
       margin-bottom: 16px;
     }
 
-    .banner-title .accent {
-      color: var(--turquoise);
-    }
+    .banner-title .accent { color: var(--turquoise); }
 
     .banner-text {
       font-size: 1.0625rem;
@@ -800,12 +722,8 @@
     }
 
     @media (max-width: 768px) {
-      .banner {
-        min-height: 440px;
-      }
-      .banner-bg {
-        background-attachment: scroll;
-      }
+      .banner { min-height: 440px; }
+      .banner-bg { background-attachment: scroll; }
     }
 
     /* ===== BENEFICIOS ===== */
@@ -820,15 +738,11 @@
     }
 
     @media (min-width: 640px) {
-      .beneficios-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .beneficios-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (min-width: 1024px) {
-      .beneficios-grid {
-        grid-template-columns: repeat(5, 1fr);
-      }
+      .beneficios-grid { grid-template-columns: repeat(5, 1fr); }
     }
 
     .beneficio-item {
@@ -844,9 +758,7 @@
     .beneficio-item::before {
       content: '';
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       height: 2px;
       background: var(--turquoise);
       transform: scaleX(0);
@@ -854,14 +766,8 @@
       transition: transform 0.5s ease;
     }
 
-    .beneficio-item:hover::before {
-      transform: scaleX(1);
-    }
-
-    .beneficio-item:hover {
-      border-color: rgba(0, 212, 200, 0.2);
-      transform: translateY(-4px);
-    }
+    .beneficio-item:hover::before { transform: scaleX(1); }
+    .beneficio-item:hover { border-color: rgba(0, 212, 200, 0.2); transform: translateY(-4px); }
 
     .beneficio-icon {
       width: 44px;
@@ -883,7 +789,6 @@
     .beneficio-name {
       font-size: 0.9375rem;
       font-weight: 700;
-      letter-spacing: 0.02em;
       color: var(--white);
       margin-bottom: 6px;
     }
@@ -894,7 +799,7 @@
       line-height: 1.55;
     }
 
-    /* ===== ANTES / DESPUÉS CARRUSEL ===== */
+    /* ===== RESULTADOS (ANTES / DESPUÉS) ===== */
     .antes-despues-wrap {
       margin-top: 56px;
       padding-top: 56px;
@@ -931,13 +836,10 @@
       font-size: clamp(1.5rem, 3vw, 2.25rem);
       font-weight: 900;
       line-height: 1.15;
-      letter-spacing: -0.02em;
       color: var(--white);
     }
 
-    .antes-despues-title .accent {
-      color: var(--turquoise);
-    }
+    .antes-despues-title .accent { color: var(--turquoise); }
 
     .antes-despues-carousel {
       position: relative;
@@ -980,15 +882,13 @@
     }
 
     @media (max-width: 640px) {
-      .ad-image-wrap {
-        aspect-ratio: 4 / 3;
-      }
+      .ad-image-wrap { aspect-ratio: 4 / 3; }
     }
 
     .ad-image-wrap img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
       transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
@@ -1009,6 +909,7 @@
       color: var(--white-dim);
       padding: 24px;
       text-align: center;
+      border: 1px dashed rgba(0, 212, 200, 0.3);
     }
 
     .ad-image-wrap .ad-fallback svg {
@@ -1017,8 +918,6 @@
       stroke: var(--turquoise);
       stroke-width: 1.5;
       fill: none;
-      stroke-linecap: round;
-      stroke-linejoin: round;
     }
 
     .ad-image-wrap .ad-fallback span {
@@ -1029,13 +928,15 @@
       color: var(--white-dim);
     }
 
-    .ad-image-wrap.img-failed img {
-      display: none;
+    .ad-image-wrap .ad-fallback a {
+      font-size: 0.6875rem;
+      color: var(--turquoise);
+      text-decoration: underline;
+      margin-top: 4px;
     }
 
-    .ad-image-wrap.img-failed .ad-fallback {
-      display: flex;
-    }
+    .ad-image-wrap.img-failed img { display: none; }
+    .ad-image-wrap.img-failed .ad-fallback { display: flex; }
 
     .ad-badge {
       position: absolute;
@@ -1047,16 +948,8 @@
       font-weight: 800;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
       z-index: 2;
       pointer-events: none;
-    }
-
-    .ad-badge-antes {
-      background: rgba(255, 255, 255, 0.12);
-      color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.25);
     }
 
     .ad-badge-despues {
@@ -1076,16 +969,9 @@
       background: var(--black-card);
     }
 
-    .ad-caption-text {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
     .ad-caption-title {
       font-size: 1rem;
       font-weight: 800;
-      letter-spacing: 0.02em;
       color: var(--white);
     }
 
@@ -1108,7 +994,6 @@
       white-space: nowrap;
     }
 
-    /* Controles del carrusel antes/después */
     .ad-controls {
       display: flex;
       align-items: center;
@@ -1169,11 +1054,7 @@
       border-radius: 999px;
     }
 
-    .ad-dot:hover {
-      background: rgba(255, 255, 255, 0.45);
-    }
-
-    /* ===== ZONA / COBERTURA ===== */
+    /* ===== ZONA ===== */
     .zona {
       background: var(--black-soft);
     }
@@ -1186,10 +1067,7 @@
     }
 
     @media (min-width: 900px) {
-      .zona-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 36px;
-      }
+      .zona-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
     }
 
     .zona-info {
@@ -1227,13 +1105,10 @@
       font-size: clamp(1.75rem, 3.5vw, 2.75rem);
       font-weight: 900;
       line-height: 1.1;
-      letter-spacing: -0.02em;
       color: var(--white);
     }
 
-    .zona-title .accent {
-      color: var(--turquoise);
-    }
+    .zona-title .accent { color: var(--turquoise); }
 
     .zona-text {
       font-size: 1rem;
@@ -1245,7 +1120,6 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 4px;
     }
 
     .zona-area {
@@ -1313,7 +1187,6 @@
       inset: 0;
       pointer-events: none;
       background: linear-gradient(180deg, transparent 60%, rgba(10, 10, 10, 0.55) 100%);
-      border-radius: var(--radius);
     }
 
     .zona-map-label {
@@ -1345,7 +1218,7 @@
       fill: none;
     }
 
-    /* ===== RESEÑAS / TESTIMONIOS CON CARRUSEL ===== */
+    /* ===== RESEÑAS ===== */
     .resenas {
       background: var(--black);
       overflow: hidden;
@@ -1370,7 +1243,6 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 36px 28px 28px;
-      transition: border-color 0.35s ease, box-shadow 0.35s ease;
       display: flex;
       flex-direction: column;
       gap: 18px;
@@ -1380,20 +1252,11 @@
     }
 
     @media (min-width: 640px) {
-      .resena-card {
-        flex: 0 0 calc(50% - 12px);
-      }
+      .resena-card { flex: 0 0 calc(50% - 12px); }
     }
 
     @media (min-width: 1024px) {
-      .resena-card {
-        flex: 0 0 calc(33.333% - 16px);
-      }
-    }
-
-    .resena-card:hover {
-      border-color: rgba(0, 212, 200, 0.3);
-      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.45);
+      .resena-card { flex: 0 0 calc(33.333% - 16px); }
     }
 
     .resena-quote {
@@ -1455,13 +1318,6 @@
       font-size: 0.9375rem;
       color: var(--black);
       flex-shrink: 0;
-      letter-spacing: 0.02em;
-    }
-
-    .resena-author {
-      display: flex;
-      flex-direction: column;
-      gap: 1px;
     }
 
     .resena-name {
@@ -1535,11 +1391,6 @@
       border-radius: 999px;
     }
 
-    .resena-dot:hover {
-      background: rgba(255, 255, 255, 0.45);
-    }
-
-    /* CTA debajo del carrusel de reseñas */
     .resenas-cta {
       margin-top: 40px;
       padding: 32px 28px;
@@ -1558,9 +1409,7 @@
     .resenas-cta::before {
       content: '';
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       height: 2px;
       background: linear-gradient(90deg, transparent, var(--turquoise), transparent);
       opacity: 0.6;
@@ -1569,13 +1418,10 @@
     .resenas-cta-title {
       font-size: clamp(1.25rem, 2.5vw, 1.625rem);
       font-weight: 800;
-      letter-spacing: -0.01em;
       color: var(--white);
     }
 
-    .resenas-cta-title .accent {
-      color: var(--turquoise);
-    }
+    .resenas-cta-title .accent { color: var(--turquoise); }
 
     .resenas-cta-text {
       font-size: 0.9375rem;
@@ -1591,11 +1437,6 @@
         text-align: left;
         padding: 32px 40px;
       }
-      .resenas-cta-text-wrap {
-        display: flex;
-        flex-direction: column;
-        gap: 6px;
-      }
     }
 
     /* ===== COMO CONTRATAR ===== */
@@ -1607,14 +1448,10 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 32px;
-      counter-reset: paso;
     }
 
     @media (min-width: 768px) {
-      .pasos-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-      }
+      .pasos-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
     }
 
     .paso {
@@ -1624,7 +1461,6 @@
       background: var(--black-card);
       border: 1px solid var(--border);
       transition: var(--transition);
-      counter-increment: paso;
     }
 
     .paso:hover {
@@ -1639,7 +1475,6 @@
       color: var(--turquoise);
       opacity: 0.35;
       margin-bottom: 16px;
-      font-variant-numeric: tabular-nums;
     }
 
     .paso-title {
@@ -1669,9 +1504,7 @@
     }
 
     @media (min-width: 640px) {
-      .redes-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .redes-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     .red-card {
@@ -1688,7 +1521,6 @@
     .red-card:hover {
       border-color: rgba(0, 212, 200, 0.3);
       transform: translateY(-3px);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
     }
 
     .red-icon {
@@ -1706,10 +1538,6 @@
     .red-icon svg {
       width: 24px;
       height: 24px;
-    }
-
-    .red-info {
-      flex: 1;
     }
 
     .red-label {
@@ -1753,22 +1581,11 @@
     }
 
     @media (min-width: 768px) {
-      .footer-grid {
-        grid-template-columns: 1.5fr 1fr 1fr;
-      }
+      .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
     }
 
-    .footer-brand .logo {
-      margin-bottom: 16px;
-    }
-
-    .footer-brand .logo-main {
-      font-size: 1.75rem;
-    }
-
-    .footer-brand .logo-sub {
-      margin-top: 2px;
-    }
+    .footer-brand .logo { margin-bottom: 16px; }
+    .footer-brand .logo-main { font-size: 1.75rem; }
 
     .footer-brand p {
       font-size: 0.875rem;
@@ -1795,9 +1612,7 @@
       transition: color var(--transition);
     }
 
-    .footer-col a:hover {
-      color: var(--white);
-    }
+    .footer-col a:hover { color: var(--white); }
 
     .footer-bottom {
       display: flex;
@@ -1812,22 +1627,13 @@
     }
 
     @media (min-width: 640px) {
-      .footer-bottom {
-        flex-direction: row;
-      }
-    }
-
-    .footer-credit {
-      font-size: 0.75rem;
-      color: var(--white-dim);
-      text-align: center;
+      .footer-bottom { flex-direction: row; }
     }
 
     .footer-credit a {
       color: var(--turquoise);
       font-weight: 700;
       transition: color var(--transition), text-shadow var(--transition);
-      display: inline-block;
     }
 
     .footer-credit a:hover {
@@ -1896,54 +1702,19 @@
     .reveal-delay-3 { transition-delay: 0.3s; }
     .reveal-delay-4 { transition-delay: 0.4s; }
 
-    /* ===== RESPONSIVE ADJUSTMENTS ===== */
+    /* ===== RESPONSIVE ===== */
     @media (max-width: 480px) {
-      .hero-actions {
-        flex-direction: column;
-        width: 100%;
-      }
-      .hero-actions .btn {
-        width: 100%;
-        padding: 16px 24px;
-      }
-      .btn {
-        padding: 14px 24px;
-        font-size: 0.75rem;
-      }
-      .section {
-        padding: 72px 0;
-      }
-      .logo-img-wrap {
-        width: 40px;
-        height: 40px;
-      }
-      .hero-logo {
-        width: 100px;
-        height: 100px;
-      }
-      .resena-card {
-        padding: 32px 22px 24px;
-      }
-      .resenas-btn {
-        width: 38px;
-        height: 38px;
-      }
-      .resenas-cta {
-        padding: 24px 20px;
-      }
-      .ad-caption {
-        padding: 16px 18px;
-      }
-      .ad-btn {
-        width: 38px;
-        height: 38px;
-      }
-      .ad-badge {
-        top: 12px;
-        left: 12px;
-        padding: 5px 10px;
-        font-size: 0.5625rem;
-      }
+      .hero-actions { flex-direction: column; width: 100%; }
+      .hero-actions .btn { width: 100%; padding: 16px 24px; }
+      .btn { padding: 14px 24px; font-size: 0.75rem; }
+      .section { padding: 72px 0; }
+      .logo-img-wrap { width: 40px; height: 40px; }
+      .hero-logo { width: 100px; height: 100px; }
+      .resena-card { padding: 32px 22px 24px; }
+      .resenas-btn { width: 38px; height: 38px; }
+      .resenas-cta { padding: 24px 20px; }
+      .ad-caption { padding: 16px 18px; }
+      .ad-btn { width: 38px; height: 38px; }
     }
   </style>
 </head>
@@ -2024,7 +1795,7 @@
     </div>
   </section>
 
-  <!-- ===== BENEFICIOS ===== -->
+  <!-- ===== BENEFICIOS + RESULTADOS ===== -->
   <section class="section beneficios" id="beneficios">
     <div class="container">
       <div class="section-header reveal">
@@ -2074,108 +1845,116 @@
         </div>
       </div>
 
-      <!-- ===== ANTES / DESPUÉS CARRUSEL ===== -->
+      <!-- ===== RESULTADOS REALES ===== -->
       <div class="antes-despues-wrap reveal" id="antesDespues">
         <div class="antes-despues-heading">
           <div class="antes-despues-label">Resultados reales</div>
-          <h3 class="antes-despues-title">Antes y <span class="accent">después</span></h3>
+          <h3 class="antes-despues-title">Mirá cómo <span class="accent">quedan</span></h3>
         </div>
 
         <div class="antes-despues-carousel" id="adCarousel">
           <div class="antes-despues-track" id="adTrack">
 
-            <!-- Slide 1: Sillones -->
+            <!-- Sillones -->
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones%20antes%20y%20despues.jpeg"
-                    alt="Sillón tapizado antes y después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones-despues.jpeg"
+                    alt="Sillón tapizado después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
+                  <span class="ad-badge ad-badge-despues">Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>Sillones · Antes y después</span>
+                    <span>No carga la imagen</span>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones-despues.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
-                  <div class="ad-caption-text">
-                    <span class="ad-caption-title">Sillones</span>
-                    <span class="ad-caption-sub">Limpieza profunda · Living</span>
+                  <div>
+                    <div class="ad-caption-title">Sillones</div>
+                    <div class="ad-caption-sub">Limpieza profunda · Living</div>
                   </div>
-                  <span class="ad-caption-tag">Antes / Después</span>
+                  <span class="ad-caption-tag">Resultado</span>
                 </div>
               </div>
             </div>
 
-            <!-- Slide 2: Butacas -->
+            <!-- Butacas -->
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20butacas.webp"
-                    alt="Butacas tapizadas antes y después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-butacas.webp"
+                    alt="Butacas tapizadas después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
+                  <span class="ad-badge ad-badge-despues">Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>Butacas · Antes y después</span>
+                    <span>No carga la imagen</span>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-butacas.webp" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
-                  <div class="ad-caption-text">
-                    <span class="ad-caption-title">Butacas</span>
-                    <span class="ad-caption-sub">Limpieza profunda · Living</span>
+                  <div>
+                    <div class="ad-caption-title">Butacas</div>
+                    <div class="ad-caption-sub">Limpieza profunda · Living</div>
                   </div>
-                  <span class="ad-caption-tag">Antes / Después</span>
+                  <span class="ad-caption-tag">Resultado</span>
                 </div>
               </div>
             </div>
 
-            <!-- Slide 3: Sillas -->
+            <!-- Sillas -->
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20sillas.jpeg"
-                    alt="Sillas tapizadas antes y después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-sillas.jpeg"
+                    alt="Sillas tapizadas después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
+                  <span class="ad-badge ad-badge-despues">Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>Sillas · Antes y después</span>
+                    <span>No carga la imagen</span>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-sillas.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
-                  <div class="ad-caption-text">
-                    <span class="ad-caption-title">Sillas</span>
-                    <span class="ad-caption-sub">Limpieza profunda · Comedor</span>
+                  <div>
+                    <div class="ad-caption-title">Sillas</div>
+                    <div class="ad-caption-sub">Limpieza profunda · Comedor</div>
                   </div>
-                  <span class="ad-caption-tag">Antes / Después</span>
+                  <span class="ad-caption-tag">Resultado</span>
                 </div>
               </div>
             </div>
 
-            <!-- Slide 4: Colchones -->
+            <!-- Colchones -->
             <div class="ad-slide">
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/antes%20despues%20colchones.jpeg"
-                    alt="Colchón antes y después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/colchones.jpeg"
+                    alt="Colchón después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
+                  <span class="ad-badge ad-badge-despues">Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                    <span>Colchones · Antes y después</span>
+                    <span>No carga la imagen</span>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/colchones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
-                  <div class="ad-caption-text">
-                    <span class="ad-caption-title">Colchones</span>
-                    <span class="ad-caption-sub">Limpieza profunda · Dormitorio</span>
+                  <div>
+                    <div class="ad-caption-title">Colchones</div>
+                    <div class="ad-caption-sub">Limpieza profunda · Dormitorio</div>
                   </div>
-                  <span class="ad-caption-tag">Antes / Después</span>
+                  <span class="ad-caption-tag">Resultado</span>
                 </div>
               </div>
             </div>
@@ -2183,13 +1962,12 @@
           </div>
         </div>
 
-        <!-- Controles -->
         <div class="ad-controls">
-          <button class="ad-btn" id="adPrev" aria-label="Slide anterior">
+          <button class="ad-btn" id="adPrev" aria-label="Resultado anterior">
             <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
           </button>
-          <div class="ad-dots" id="adDots" role="tablist" aria-label="Seleccionar imagen antes y después"></div>
-          <button class="ad-btn" id="adNext" aria-label="Siguiente slide">
+          <div class="ad-dots" id="adDots" role="tablist" aria-label="Seleccionar resultado"></div>
+          <button class="ad-btn" id="adNext" aria-label="Siguiente resultado">
             <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
         </div>
@@ -2301,7 +2079,7 @@
     </div>
   </section>
 
-  <!-- ===== RESEÑAS / TESTIMONIOS CON CARRUSEL ===== -->
+  <!-- ===== RESEÑAS ===== -->
   <section class="section resenas" id="resenas">
     <div class="container">
       <div class="section-header reveal">
@@ -2313,15 +2091,14 @@
       <div class="resenas-carousel reveal" id="resenasCarousel">
         <div class="resenas-track" id="resenasTrack">
 
-          <!-- Reseña 1 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">Hicimos limpiar las sillas de las oficinas de la empresa y quedaron como nuevas. Son excelentes y muy recomendables.</p>
             <div class="resena-footer">
@@ -2333,15 +2110,14 @@
             </div>
           </article>
 
-          <!-- Reseña 2 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">Mi sillón tenía manchas que creí imposibles de sacar. Quedó impecable y el aroma a limpio duró semanas. Un servicio de diez.</p>
             <div class="resena-footer">
@@ -2353,15 +2129,14 @@
             </div>
           </article>
 
-          <!-- Reseña 3 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">Puntuales, prolijos y muy profesionales. Limpiaron el colchón y el sillón del auto. Se nota muchísimo la diferencia.</p>
             <div class="resena-footer">
@@ -2373,15 +2148,14 @@
             </div>
           </article>
 
-          <!-- Reseña 4 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">Contraté el servicio para el sillón del living y terminé sumando los colchones. Excelente atención y resultados visibles al instante.</p>
             <div class="resena-footer">
@@ -2393,15 +2167,14 @@
             </div>
           </article>
 
-          <!-- Reseña 5 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">Vino a casa, trabajó con cuidado y dejó todo impecable. Los sillones recuperaron el color original. Volvería a contratarlos sin dudar.</p>
             <div class="resena-footer">
@@ -2413,15 +2186,14 @@
             </div>
           </article>
 
-          <!-- Reseña 6 -->
           <article class="resena-card">
             <span class="resena-quote" aria-hidden="true">“</span>
             <div class="resena-stars" aria-label="5 de 5 estrellas">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             </div>
             <p class="resena-text">El tapizado del auto quedó como nuevo. Se tomaron su tiempo, explicaron cada paso y el precio fue justo. Muy conformes.</p>
             <div class="resena-footer">
@@ -2435,7 +2207,6 @@
 
         </div>
 
-        <!-- Controles del carrusel -->
         <div class="resenas-controls">
           <button class="resenas-btn" id="resenasPrev" aria-label="Reseña anterior">
             <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
@@ -2447,7 +2218,6 @@
         </div>
       </div>
 
-      <!-- CTA: Dejanos tu reseña por WhatsApp -->
       <div class="resenas-cta reveal">
         <div class="resenas-cta-text-wrap">
           <h3 class="resenas-cta-title">¿Ya trabajaste con nosotros? <span class="accent">Dejanos tu reseña</span></h3>
@@ -2491,7 +2261,7 @@
     </div>
   </section>
 
-  <!-- ===== ZONA / COBERTURA ===== -->
+  <!-- ===== ZONA ===== -->
   <section class="section zona" id="zona">
     <div class="container">
       <div class="section-header reveal">
@@ -2638,30 +2408,24 @@
     (function() {
       'use strict';
 
-      /* ===== HEADER SCROLL ===== */
+      /* HEADER SCROLL */
       const header = document.getElementById('header');
       window.addEventListener('scroll', function() {
-        if (window.scrollY > 60) {
-          header.classList.add('scrolled');
-        } else {
-          header.classList.remove('scrolled');
-        }
+        header.classList.toggle('scrolled', window.scrollY > 60);
       }, { passive: true });
 
-      /* ===== MOBILE MENU ===== */
+      /* MOBILE MENU */
       const menuToggle = document.getElementById('menuToggle');
       const navMobile = document.getElementById('navMobile');
       const mobileLinks = document.querySelectorAll('.nav-link-mobile');
 
-      function toggleMenu() {
+      menuToggle.addEventListener('click', function() {
         const isOpen = navMobile.classList.contains('open');
         menuToggle.classList.toggle('active');
         navMobile.classList.toggle('open');
         menuToggle.setAttribute('aria-expanded', !isOpen);
         document.body.style.overflow = isOpen ? '' : 'hidden';
-      }
-
-      menuToggle.addEventListener('click', toggleMenu);
+      });
 
       mobileLinks.forEach(function(link) {
         link.addEventListener('click', function() {
@@ -2672,58 +2436,38 @@
         });
       });
 
-      /* ===== HERO CAROUSEL ===== */
+      /* HERO CAROUSEL */
       const slides = document.querySelectorAll('.hero-slide');
       const dots = document.querySelectorAll('.hero-dot');
-      let currentSlide = 0;
-      let slideInterval = null;
-      const SLIDE_DURATION = 5000;
+      let currentSlide = 0, slideInterval = null;
 
       function goToSlide(index) {
         if (index === currentSlide) return;
         slides[currentSlide].classList.remove('active');
         dots[currentSlide].classList.remove('active');
         dots[currentSlide].setAttribute('aria-selected', 'false');
-
         currentSlide = index;
         slides[currentSlide].classList.add('active');
         dots[currentSlide].classList.add('active');
         dots[currentSlide].setAttribute('aria-selected', 'true');
       }
 
-      function nextSlide() {
-        goToSlide((currentSlide + 1) % slides.length);
-      }
-
-      function startCarousel() {
-        if (slideInterval) clearInterval(slideInterval);
-        slideInterval = setInterval(nextSlide, SLIDE_DURATION);
-      }
-
-      function resetCarousel() {
-        if (slideInterval) clearInterval(slideInterval);
-        startCarousel();
-      }
+      function nextSlide() { goToSlide((currentSlide + 1) % slides.length); }
+      function startCarousel() { if (slideInterval) clearInterval(slideInterval); slideInterval = setInterval(nextSlide, 5000); }
 
       dots.forEach(function(dot) {
         dot.addEventListener('click', function() {
-          const index = parseInt(this.getAttribute('data-slide'), 10);
-          goToSlide(index);
-          resetCarousel();
+          goToSlide(parseInt(this.getAttribute('data-slide'), 10));
+          startCarousel();
         });
       });
 
       const heroSection = document.querySelector('.hero');
-      heroSection.addEventListener('mouseenter', function() {
-        if (slideInterval) clearInterval(slideInterval);
-      });
-      heroSection.addEventListener('mouseleave', function() {
-        startCarousel();
-      });
-
+      heroSection.addEventListener('mouseenter', function() { if (slideInterval) clearInterval(slideInterval); });
+      heroSection.addEventListener('mouseleave', startCarousel);
       startCarousel();
 
-      /* ===== ANTES / DESPUÉS CARRUSEL ===== */
+      /* RESULTADOS CARRUSEL */
       const adTrack = document.getElementById('adTrack');
       const adSlides = adTrack ? Array.from(adTrack.children) : [];
       const adPrev = document.getElementById('adPrev');
@@ -2731,10 +2475,7 @@
       const adDots = document.getElementById('adDots');
 
       if (adTrack && adSlides.length > 0) {
-        let adIndex = 0;
-        let adInterval = null;
-        const AD_DURATION = 5000;
-
+        let adIndex = 0, adInterval = null;
         function buildAdDots() {
           adDots.innerHTML = '';
           for (let i = 0; i < adSlides.length; i++) {
@@ -2751,71 +2492,33 @@
             adDots.appendChild(dot);
           }
         }
-
         function updateAd() {
           if (adIndex < 0) adIndex = adSlides.length - 1;
           if (adIndex >= adSlides.length) adIndex = 0;
-
           adTrack.style.transform = 'translateX(' + (-adIndex * 100) + '%)';
-
           const dotsArr = adDots.children;
           for (let i = 0; i < dotsArr.length; i++) {
             dotsArr[i].classList.toggle('active', i === adIndex);
             dotsArr[i].setAttribute('aria-selected', i === adIndex ? 'true' : 'false');
           }
         }
+        function nextAd() { adIndex = (adIndex + 1) % adSlides.length; updateAd(); }
+        function prevAd() { adIndex = (adIndex - 1 + adSlides.length) % adSlides.length; updateAd(); }
+        function startAdAuto() { if (adInterval) clearInterval(adInterval); adInterval = setInterval(nextAd, 5000); }
+        function resetAdAuto() { if (adInterval) clearInterval(adInterval); startAdAuto(); }
 
-        function nextAd() {
-          adIndex++;
-          if (adIndex >= adSlides.length) adIndex = 0;
-          updateAd();
-        }
-
-        function prevAd() {
-          adIndex--;
-          if (adIndex < 0) adIndex = adSlides.length - 1;
-          updateAd();
-        }
-
-        function startAdAuto() {
-          if (adInterval) clearInterval(adInterval);
-          adInterval = setInterval(nextAd, AD_DURATION);
-        }
-
-        function resetAdAuto() {
-          if (adInterval) clearInterval(adInterval);
-          startAdAuto();
-        }
-
-        if (adPrev) {
-          adPrev.addEventListener('click', function() {
-            prevAd();
-            resetAdAuto();
-          });
-        }
-
-        if (adNext) {
-          adNext.addEventListener('click', function() {
-            nextAd();
-            resetAdAuto();
-          });
-        }
+        adPrev.addEventListener('click', function() { prevAd(); resetAdAuto(); });
+        adNext.addEventListener('click', function() { nextAd(); resetAdAuto(); });
 
         const adCarousel = document.getElementById('adCarousel');
-        if (adCarousel) {
-          adCarousel.addEventListener('mouseenter', function() {
-            if (adInterval) clearInterval(adInterval);
-          });
-          adCarousel.addEventListener('mouseleave', function() {
-            startAdAuto();
-          });
-        }
+        adCarousel.addEventListener('mouseenter', function() { if (adInterval) clearInterval(adInterval); });
+        adCarousel.addEventListener('mouseleave', startAdAuto);
 
         buildAdDots();
         startAdAuto();
       }
 
-      /* ===== RESEÑAS CARRUSEL ROTATIVO ===== */
+      /* RESEÑAS CARRUSEL */
       const resenasTrack = document.getElementById('resenasTrack');
       const resenasCards = resenasTrack ? Array.from(resenasTrack.children) : [];
       const resenasPrev = document.getElementById('resenasPrev');
@@ -2823,18 +2526,12 @@
       const resenasDots = document.getElementById('resenasDots');
 
       if (resenasTrack && resenasCards.length > 0) {
-        let resenasIndex = 0;
-        let resenasPerView = 1;
-        let resenasMaxIndex = 0;
-        let resenasInterval = null;
-        const RESENA_DURATION = 4500;
-
+        let resenasIndex = 0, resenasPerView = 1, resenasMaxIndex = 0, resenasInterval = null;
         function getPerView() {
           if (window.innerWidth >= 1024) return 3;
           if (window.innerWidth >= 640) return 2;
           return 1;
         }
-
         function buildDots() {
           resenasDots.innerHTML = '';
           resenasMaxIndex = Math.max(0, resenasCards.length - resenasPerView);
@@ -2852,80 +2549,30 @@
             resenasDots.appendChild(dot);
           }
         }
-
         function updateResenas() {
           if (resenasIndex < 0) resenasIndex = resenasMaxIndex;
           if (resenasIndex > resenasMaxIndex) resenasIndex = 0;
-
           const card = resenasCards[0];
-          const trackStyle = window.getComputedStyle(resenasTrack);
-          const gap = parseFloat(trackStyle.gap) || 24;
+          const gap = parseFloat(getComputedStyle(resenasTrack).gap) || 24;
           const cardWidth = card.getBoundingClientRect().width + gap;
-
           resenasTrack.style.transform = 'translateX(' + (-resenasIndex * cardWidth) + 'px)';
-
           const dotsArr = resenasDots.children;
           for (let i = 0; i < dotsArr.length; i++) {
             dotsArr[i].classList.toggle('active', i === resenasIndex);
             dotsArr[i].setAttribute('aria-selected', i === resenasIndex ? 'true' : 'false');
           }
         }
+        function nextResena() { resenasIndex++; if (resenasIndex > resenasMaxIndex) resenasIndex = 0; updateResenas(); }
+        function prevResena() { resenasIndex--; if (resenasIndex < 0) resenasIndex = resenasMaxIndex; updateResenas(); }
+        function startResenasAuto() { if (resenasInterval) clearInterval(resenasInterval); resenasInterval = setInterval(nextResena, 4500); }
+        function resetResenasAuto() { if (resenasInterval) clearInterval(resenasInterval); startResenasAuto(); }
 
-        function nextResena() {
-          resenasIndex++;
-          if (resenasIndex > resenasMaxIndex) resenasIndex = 0;
-          updateResenas();
-        }
-
-        function prevResena() {
-          resenasIndex--;
-          if (resenasIndex < 0) resenasIndex = resenasMaxIndex;
-          updateResenas();
-        }
-
-        function startResenasAuto() {
-          if (resenasInterval) clearInterval(resenasInterval);
-          resenasInterval = setInterval(nextResena, RESENA_DURATION);
-        }
-
-        function resetResenasAuto() {
-          if (resenasInterval) clearInterval(resenasInterval);
-          startResenasAuto();
-        }
-
-        function initResenas() {
-          resenasPerView = getPerView();
-          if (resenasIndex > resenasCards.length - resenasPerView) {
-            resenasIndex = Math.max(0, resenasCards.length - resenasPerView);
-          }
-          buildDots();
-          updateResenas();
-          startResenasAuto();
-        }
-
-        if (resenasPrev) {
-          resenasPrev.addEventListener('click', function() {
-            prevResena();
-            resetResenasAuto();
-          });
-        }
-
-        if (resenasNext) {
-          resenasNext.addEventListener('click', function() {
-            nextResena();
-            resetResenasAuto();
-          });
-        }
+        resenasPrev.addEventListener('click', function() { prevResena(); resetResenasAuto(); });
+        resenasNext.addEventListener('click', function() { nextResena(); resetResenasAuto(); });
 
         const resenasCarousel = document.getElementById('resenasCarousel');
-        if (resenasCarousel) {
-          resenasCarousel.addEventListener('mouseenter', function() {
-            if (resenasInterval) clearInterval(resenasInterval);
-          });
-          resenasCarousel.addEventListener('mouseleave', function() {
-            startResenasAuto();
-          });
-        }
+        resenasCarousel.addEventListener('mouseenter', function() { if (resenasInterval) clearInterval(resenasInterval); });
+        resenasCarousel.addEventListener('mouseleave', startResenasAuto);
 
         let resizeTimeout;
         window.addEventListener('resize', function() {
@@ -2940,12 +2587,14 @@
           }, 150);
         });
 
-        initResenas();
+        resenasPerView = getPerView();
+        buildDots();
+        updateResenas();
+        startResenasAuto();
       }
 
-      /* ===== REVEAL ON SCROLL ===== */
+      /* REVEAL ON SCROLL */
       const revealElements = document.querySelectorAll('.reveal');
-
       if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver(function(entries) {
           entries.forEach(function(entry) {
@@ -2954,24 +2603,15 @@
               observer.unobserve(entry.target);
             }
           });
-        }, {
-          threshold: 0.12,
-          rootMargin: '0px 0px -40px 0px'
-        });
-
-        revealElements.forEach(function(el) {
-          observer.observe(el);
-        });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealElements.forEach(function(el) { observer.observe(el); });
       } else {
-        revealElements.forEach(function(el) {
-          el.classList.add('visible');
-        });
+        revealElements.forEach(function(el) { el.classList.add('visible'); });
       }
 
-      /* ===== OCULTAR WHATSAPP FLOTANTE AL LLEGAR AL FOOTER ===== */
+      /* WHATSAPP FLOAT HIDE ON FOOTER */
       const waFloat = document.getElementById('waFloat');
       const footer = document.getElementById('footer');
-
       function checkFooter() {
         const footerRect = footer.getBoundingClientRect();
         const windowHeight = window.innerHeight || document.documentElement.clientHeight;
@@ -2981,16 +2621,13 @@
           waFloat.classList.remove('hidden');
         }
       }
-
       window.addEventListener('scroll', checkFooter, { passive: true });
       window.addEventListener('resize', checkFooter);
       checkFooter();
 
-      /* ===== DYNAMIC YEAR ===== */
+      /* YEAR */
       document.getElementById('year').textContent = new Date().getFullYear();
-
     })();
   </script>
-
 </body>
 </html>
