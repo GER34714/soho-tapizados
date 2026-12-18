@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="SOHO Limpieza de Tapizados">
-  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og-tags.webp">
+  <meta property="og:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SOHO Limpieza de Tapizados - Renová tus espacios, recuperá tus tapizados">
@@ -22,8 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="SOHO | Limpieza de Tapizados a Domicilio">
   <meta name="twitter:description" content="Limpieza profunda a domicilio para sillones, sillas, colchones y autos. Zona Norte del Gran Buenos Aires.">
-  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/og-tags.webp">
-  <meta name="twitter:image:alt" content="SOHO Limpieza de Tapizados">
+  <meta name="twitter:image" content="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/og-tags.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -449,9 +448,7 @@
       animation: fadeUp 0.8s 0.35s forwards;
     }
 
-    .hero-title .accent {
-      color: var(--turquoise);
-    }
+    .hero-title .accent { color: var(--turquoise); }
 
     .hero-subtitle {
       font-size: clamp(0.875rem, 1.6vw, 1.125rem);
@@ -572,9 +569,7 @@
     }
 
     /* ===== SERVICIOS ===== */
-    .servicios {
-      background: var(--black);
-    }
+    .servicios { background: var(--black); }
 
     .servicios-grid {
       display: grid;
@@ -604,6 +599,7 @@
     .servicio-card:hover {
       border-color: rgba(0, 212, 200, 0.25);
       transform: translateY(-4px);
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.45);
     }
 
     .servicio-img-wrap {
@@ -621,12 +617,31 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
-      transition: transform 0.7s;
+      transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       padding: 8px;
     }
 
     .servicio-card:hover .servicio-img-wrap img {
       transform: scale(1.05);
+    }
+
+    .servicio-accent {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--turquoise);
+      z-index: 2;
+      opacity: 0;
+      transform: scale(0);
+      transition: var(--transition);
+    }
+
+    .servicio-card:hover .servicio-accent {
+      opacity: 1;
+      transform: scale(1);
     }
 
     .servicio-img-wrap .img-fallback-box {
@@ -639,6 +654,9 @@
       gap: 12px;
       background: var(--black-card);
       color: var(--white-dim);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
       padding: 24px;
       text-align: center;
     }
@@ -708,6 +726,7 @@
       font-size: clamp(1.75rem, 4vw, 3rem);
       font-weight: 900;
       line-height: 1.1;
+      letter-spacing: -0.01em;
       color: var(--white);
       margin-bottom: 16px;
     }
@@ -727,9 +746,7 @@
     }
 
     /* ===== BENEFICIOS ===== */
-    .beneficios {
-      background: var(--black-soft);
-    }
+    .beneficios { background: var(--black-soft); }
 
     .beneficios-grid {
       display: grid;
@@ -789,6 +806,7 @@
     .beneficio-name {
       font-size: 0.9375rem;
       font-weight: 700;
+      letter-spacing: 0.02em;
       color: var(--white);
       margin-bottom: 6px;
     }
@@ -836,6 +854,7 @@
       font-size: clamp(1.5rem, 3vw, 2.25rem);
       font-weight: 900;
       line-height: 1.15;
+      letter-spacing: -0.02em;
       color: var(--white);
     }
 
@@ -1055,9 +1074,7 @@
     }
 
     /* ===== ZONA ===== */
-    .zona {
-      background: var(--black-soft);
-    }
+    .zona { background: var(--black-soft); }
 
     .zona-grid {
       display: grid;
@@ -1105,6 +1122,7 @@
       font-size: clamp(1.75rem, 3.5vw, 2.75rem);
       font-weight: 900;
       line-height: 1.1;
+      letter-spacing: -0.02em;
       color: var(--white);
     }
 
@@ -1120,6 +1138,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+      margin-top: 4px;
     }
 
     .zona-area {
@@ -1440,9 +1459,7 @@
     }
 
     /* ===== COMO CONTRATAR ===== */
-    .contratar {
-      background: var(--black-soft);
-    }
+    .contratar { background: var(--black-soft); }
 
     .pasos-grid {
       display: grid;
@@ -1491,9 +1508,7 @@
     }
 
     /* ===== REDES ===== */
-    .redes {
-      background: var(--black);
-    }
+    .redes { background: var(--black); }
 
     .redes-grid {
       display: grid;
@@ -1535,10 +1550,7 @@
       color: var(--turquoise);
     }
 
-    .red-icon svg {
-      width: 24px;
-      height: 24px;
-    }
+    .red-icon svg { width: 24px; height: 24px; }
 
     .red-label {
       font-size: 0.6875rem;
@@ -1845,11 +1857,11 @@
         </div>
       </div>
 
-      <!-- ===== RESULTADOS REALES ===== -->
+      <!-- ===== RESULTADOS REALES (ANTES / DESPUÉS) ===== -->
       <div class="antes-despues-wrap reveal" id="antesDespues">
         <div class="antes-despues-heading">
           <div class="antes-despues-label">Resultados reales</div>
-          <h3 class="antes-despues-title">Mirá cómo <span class="accent">quedan</span></h3>
+          <h3 class="antes-despues-title">Antes y <span class="accent">después</span></h3>
         </div>
 
         <div class="antes-despues-carousel" id="adCarousel">
@@ -1860,15 +1872,15 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones-despues.jpeg"
-                    alt="Sillón tapizado después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg"
+                    alt="Sillones antes y después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
-                  <span class="ad-badge ad-badge-despues">Después</span>
+                  <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/sillones-despues.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1886,15 +1898,15 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-butacas.webp"
-                    alt="Butacas tapizadas después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp"
+                    alt="Butacas antes y después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
-                  <span class="ad-badge ad-badge-despues">Después</span>
+                  <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-butacas.webp" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/butacas.webp" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1912,15 +1924,15 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-sillas.jpeg"
-                    alt="Sillas tapizadas después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg"
+                    alt="Sillas antes y después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
-                  <span class="ad-badge ad-badge-despues">Después</span>
+                  <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/despues-sillas.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/sillas.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -1938,15 +1950,15 @@
               <div class="ad-frame">
                 <div class="ad-image-wrap">
                   <img
-                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/colchones.jpeg"
-                    alt="Colchón después de la limpieza profunda"
+                    src="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg"
+                    alt="Colchones antes y después de la limpieza profunda"
                     loading="eager"
                     onerror="this.parentElement.classList.add('img-failed');">
-                  <span class="ad-badge ad-badge-despues">Después</span>
+                  <span class="ad-badge ad-badge-despues">Antes / Después</span>
                   <div class="ad-fallback">
                     <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     <span>No carga la imagen</span>
-                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/imagenes%20de%20soho%20sillones/colchones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
+                    <a href="https://qqeibunzugtfgwwayaxj.supabase.co/storage/v1/object/public/soho/colchones.jpeg" target="_blank" rel="noopener">Abrir imagen</a>
                   </div>
                 </div>
                 <div class="ad-caption">
@@ -2431,7 +2443,6 @@
         link.addEventListener('click', function() {
           menuToggle.classList.remove('active');
           navMobile.classList.remove('open');
-          menuToggle.setAttribute('aria-expanded', 'false');
           document.body.style.overflow = '';
         });
       });
@@ -2445,11 +2456,9 @@
         if (index === currentSlide) return;
         slides[currentSlide].classList.remove('active');
         dots[currentSlide].classList.remove('active');
-        dots[currentSlide].setAttribute('aria-selected', 'false');
         currentSlide = index;
         slides[currentSlide].classList.add('active');
         dots[currentSlide].classList.add('active');
-        dots[currentSlide].setAttribute('aria-selected', 'true');
       }
 
       function nextSlide() { goToSlide((currentSlide + 1) % slides.length); }
@@ -2481,8 +2490,6 @@
           for (let i = 0; i < adSlides.length; i++) {
             const dot = document.createElement('button');
             dot.className = 'ad-dot' + (i === adIndex ? ' active' : '');
-            dot.setAttribute('role', 'tab');
-            dot.setAttribute('aria-selected', i === adIndex ? 'true' : 'false');
             dot.setAttribute('aria-label', 'Ver resultado ' + (i + 1));
             dot.addEventListener('click', function() {
               adIndex = i;
@@ -2499,7 +2506,6 @@
           const dotsArr = adDots.children;
           for (let i = 0; i < dotsArr.length; i++) {
             dotsArr[i].classList.toggle('active', i === adIndex);
-            dotsArr[i].setAttribute('aria-selected', i === adIndex ? 'true' : 'false');
           }
         }
         function nextAd() { adIndex = (adIndex + 1) % adSlides.length; updateAd(); }
@@ -2538,8 +2544,6 @@
           for (let i = 0; i <= resenasMaxIndex; i++) {
             const dot = document.createElement('button');
             dot.className = 'resena-dot' + (i === resenasIndex ? ' active' : '');
-            dot.setAttribute('role', 'tab');
-            dot.setAttribute('aria-selected', i === resenasIndex ? 'true' : 'false');
             dot.setAttribute('aria-label', 'Ver reseña ' + (i + 1));
             dot.addEventListener('click', function() {
               resenasIndex = i;
@@ -2559,7 +2563,6 @@
           const dotsArr = resenasDots.children;
           for (let i = 0; i < dotsArr.length; i++) {
             dotsArr[i].classList.toggle('active', i === resenasIndex);
-            dotsArr[i].setAttribute('aria-selected', i === resenasIndex ? 'true' : 'false');
           }
         }
         function nextResena() { resenasIndex++; if (resenasIndex > resenasMaxIndex) resenasIndex = 0; updateResenas(); }
@@ -2574,17 +2577,13 @@
         resenasCarousel.addEventListener('mouseenter', function() { if (resenasInterval) clearInterval(resenasInterval); });
         resenasCarousel.addEventListener('mouseleave', startResenasAuto);
 
-        let resizeTimeout;
         window.addEventListener('resize', function() {
-          clearTimeout(resizeTimeout);
-          resizeTimeout = setTimeout(function() {
-            resenasPerView = getPerView();
-            if (resenasIndex > resenasCards.length - resenasPerView) {
-              resenasIndex = Math.max(0, resenasCards.length - resenasPerView);
-            }
-            buildDots();
-            updateResenas();
-          }, 150);
+          resenasPerView = getPerView();
+          if (resenasIndex > resenasCards.length - resenasPerView) {
+            resenasIndex = Math.max(0, resenasCards.length - resenasPerView);
+          }
+          buildDots();
+          updateResenas();
         });
 
         resenasPerView = getPerView();
