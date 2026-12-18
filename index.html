@@ -871,6 +871,8 @@
 
     .antes-despues-track {
       display: flex;
+      align-items: stretch;
+      min-height: 300px;
       transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       will-change: transform;
     }
@@ -879,10 +881,12 @@
       flex: 0 0 100%;
       min-width: 0;
       padding: 0 2px;
+      display: flex;
     }
 
     .ad-frame {
       position: relative;
+      width: 100%;
       border-radius: var(--radius);
       overflow: hidden;
       background: var(--black-card);
@@ -897,10 +901,10 @@
       background: #0d0d0d;
       overflow: hidden;
       aspect-ratio: 16 / 10;
+      min-height: 200px;
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 200px;
     }
 
     @media (max-width: 640px) {
